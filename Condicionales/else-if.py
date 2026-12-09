@@ -7,6 +7,5 @@ if dinero_ganado >= 100:
     else: print ("Deja de gastar tanto.")
 elif dinero_ganado >= 50:
     if dinero_gastado <= 25:
-        print("Te queda poco.")
-else:
+        print("Te queda poco.") 
     print("eres un pobre")
