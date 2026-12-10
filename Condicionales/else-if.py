@@ -10,3 +10,4 @@ elif dinero_ganado >= 50:
         print("Te queda poco.")
 else:
     print("eres un pobre")
+
